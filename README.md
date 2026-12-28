@@ -1,44 +1,59 @@
 # Kende Daniel Rethelyi
 
-Computer science student at KIT. I build software prototypes and lead teams in computer vision, robotics and games.
+I study computer science at KIT in Karlsruhe. I build fleet planning software, design parts for a rescue robot and make games for students learning to program with AI agents.
 
-[Portfolio](https://kendedanielrethelyi.de/) · [CV (English)](https://kendedanielrethelyi.de/cv/en/) · [Lebenslauf](https://kendedanielrethelyi.de/cv/) · [LinkedIn](https://www.linkedin.com/in/kende-daniel-rethelyi-b8647a363/)
+[Portfolio](https://kendedanielrethelyi.de/) · [CV in English](https://kendedanielrethelyi.de/cv/en/) · [Lebenslauf](https://kendedanielrethelyi.de/cv/) · [LinkedIn](https://www.linkedin.com/in/kende-daniel-rethelyi-b8647a363/)
 
-## Current work
+## What I’m building
 
-- [LogiTrans](https://kendedanielrethelyi.de/projects/#logitrans). Building a fleet electrification dashboard for per-truck charging schedules, shared depot limits and payback.
+- **[Gapweaver](https://kendedanielrethelyi.de/projects/#gapweaver)** · I lead technical development on a flexible search and rescue robot. I designed the three-cord steering mechanism and the front camera mount in CAD.
+- **[SimuFleet](https://kendedanielrethelyi.de/projects/#simufleet)** · I build a dashboard to help operators decide which vehicles to switch to electric. It compares costs and payback by route and shows when each vehicle can charge within the depot’s power limit.
+- **[Visavi](https://kendedanielrethelyi.de/projects/#visavi)** · I work on software design and privacy for a platform where applicants can find employers, track their German work visa applications and share experiences.
+- **[PionierGarage IT](https://pioniergarage.de/)** · Five of my pull requests were merged into GROW, including [event pages](https://github.com/pioniergarage/growx/pull/160) and [signups](https://github.com/pioniergarage/growx/pull/157). [Registration](https://github.com/pioniergarage/growx/pull/161) saves answers only after sign-in and handles retries without duplicate entries. [Video embeds](https://github.com/pioniergarage/growx/pull/152) load after opt-in and disappear on withdrawal. I also built [contact and partnership forms in three languages](https://github.com/pioniergarage/pionier-garage-site/pull/52).
 
-  <p><img src="assets/logitrans-dashboard-profile.jpg" width="280" alt="LogiTrans prototype comparing fleet replacement costs."> <img src="assets/logitrans-charging-plan-profile.jpg" width="280" alt="Simulated charging schedule showing prices and charging windows for each truck."></p>
+## Recent releases
 
-- [RubbleBot](https://kendedanielrethelyi.de/projects/#rubblebot). Technical lead on CAD concepts for three-cord steering and a tip camera for a flexible rescue robot.
+| Project | What you can try |
+| --- | --- |
+| [Frostbyte](https://frostbyte-wintercamp-arena.thelivingpixel.chatgpt.site/) | Pit bots against each other in three games and replay matches to see where a strategy went wrong. I built the arena for a two-day BWINF Wintercamp workshop I’m preparing for 15 students. |
+| [Still](https://kende-daniel-rethelyi.itch.io/still) | Start an offline Android focus session with one of five soundscapes. With optional read-only calendar access, the timer can leave five minutes before the next appointment. |
+| [BLOCKSPIRE](https://kende-daniel-rethelyi.itch.io/blockspire) | Clear a board with three pieces in 48 puzzles in version 1.2. The [open-source TypeScript engine](https://github.com/LivingPixel-pixel/blockspire) has 73 tests, including 290 simulated games with no stalls detected. |
+| [Misaligned](https://kende-daniel-rethelyi.itch.io/misaligned) | Navigate shifting corridors by sound. I led the team that won **first place at HACK//OPS Game Jam Karlsruhe 2026**. Chapter I includes sound captions and reduced motion. |
 
-  <p><img src="assets/rubblebot-steering-profile.jpg" width="280" alt="RubbleBot CAD concept in a bent steering configuration."> <img src="assets/rubblebot-camera-front-profile.jpg" width="280" alt="Front view of the CAD concept showing the central camera mount and three supports."></p>
+<details>
+<summary>See the CAD models, early dashboard and gameplay</summary>
 
-- **[Misaligned](https://kende-daniel-rethelyi.itch.io/misaligned).** I lead the team developing this browser puzzle game, working on the concept, AI prompting, playtesting and spatial audio. We won **1st place at HACK//OPS Game Jam Karlsruhe 2026**.
+**Gapweaver**
 
-  <p><img src="assets/misaligned-vision-profile.jpg" width="280" alt="Misaligned gameplay showing the Vision exam and a folded hallway."> <img src="assets/misaligned-rotation-profile.jpg" width="280" alt="Misaligned gameplay showing the rotating corridor puzzle."></p>
+<p><img src="assets/rubblebot-steering-profile.jpg" width="280" alt="Early Gapweaver CAD concept in a bent steering configuration."> <img src="assets/rubblebot-camera-front-profile.jpg" width="280" alt="Front view of the CAD concept showing the central camera mount and three supports."></p>
 
-- **[PionierGarage IT](https://pioniergarage.de/).** I’m a member of the IT team working on GROW. My four merged pull requests cover [account registration](https://github.com/pioniergarage/growx/pull/161), [consent handling](https://github.com/pioniergarage/growx/pull/152), [event pages](https://github.com/pioniergarage/growx/pull/160) and [event signups](https://github.com/pioniergarage/growx/pull/157). I also helped organize GROW workshops.
+**SimuFleet**
 
-- **[Visavi](https://kendedanielrethelyi.de/#visavi).** I’m helping build a community where people applying for German work visas can share their experiences and support one another.
+<p><img src="assets/logitrans-dashboard-profile.jpg" width="280" alt="Earlier SimuFleet prototype comparing fleet replacement costs."> <img src="assets/logitrans-charging-plan-profile.jpg" width="280" alt="Simulated charging schedule showing prices and charging windows for each truck."></p>
 
-## Selected projects
+**Misaligned**
 
-- **[TrackGuard](https://github.com/LivingPixel-pixel/trackguard-localization).** Led the hackathon team building a camera-based vehicle localization prototype. The same-session development run recorded **17.5 cm position RMSE** on 411 published frames out of 460. [Replay and error charts](https://livingpixel-pixel.github.io/trackguard-localization/)
+<p><img src="assets/misaligned-vision-profile.jpg" width="280" alt="Misaligned gameplay showing the Vision exam and a folded hallway."> <img src="assets/misaligned-rotation-profile.jpg" width="280" alt="Misaligned gameplay showing the rotating corridor puzzle."></p>
+
+</details>
+
+## Selected engineering projects
+
+- **[TrackGuard](https://github.com/LivingPixel-pixel/trackguard-localization)** · I led a team of five working on seven-camera vehicle tracking. On a two-lap development replay with a known starting pose, the tracker produced estimates for **411 of 460 frames** with **17.5 cm root mean square position error**. [Replay and error charts](https://livingpixel-pixel.github.io/trackguard-localization/)
 
   <p><img src="assets/trackguard-replay.gif" width="280" alt="Replay of the TrackGuard development run with position and yaw error charts."> <img src="assets/schubki-hackathon-2026-profile.jpg" width="280" alt="TrackGuard project poster for the SchubKI National AI Hackathon 2026."></p>
 
-- **[SilenceAI](https://github.com/Jokel8/silenceai).** Co-founded the sign-language recognition project, coordinated the team and presented the prototype. **GROW 2025/26 finalist at KIT.**
+- **[SilenceAI](https://github.com/Jokel8/silenceai)** · I co-founded the German Sign Language recognition project, coordinated the team and presented our prototype. We reached the **GROW 2025/26 final at KIT**. The second image shows a later browser prototype.
 
   <p><img src="assets/silenceai-prototype-profile.jpg" width="280" alt="SilenceAI prototype interface."> <img src="assets/silenceai-verstehen-profile.jpg" width="280" alt="A recorded DGS example with a recognition result in the later prototype."></p>
 
   <sub>“Verstehen” by 134.130.170.112 via <a href="https://signdict.org/entry/3561">Wikisign / SignDict</a>. Resized and annotated with the classifier result under <a href="https://creativecommons.org/licenses/by-sa/3.0/de/">CC BY-SA 3.0 DE</a>.</sub>
 
-- **[CraftGPT](https://github.com/LivingPixel-pixel/CraftGPT).** Designed the generation and preview workflow for a Minecraft building mod. Experimental v1.0.0 prerelease.
+- **[CraftGPT](https://github.com/LivingPixel-pixel/CraftGPT)** · I designed a workflow for previewing and revising AI-generated Minecraft builds before placing them. The experimental release includes [builds for seven game versions](https://github.com/LivingPixel-pixel/CraftGPT/blob/main/docs/V1_VALIDATION.md).
 
   <p><img src="assets/craftgpt-wolf-profile.jpg" width="280" alt="Wolf structure previewed in Minecraft with CraftGPT."> <img src="assets/craftgpt-snowman-profile.jpg" width="280" alt="Snowman structure built in Minecraft with CraftGPT."></p>
 
-- **[Climate Canopy](https://github.com/LivingPixel-pixel/climate-canopy).** Set product direction and developed an open-source, browser-local climate journal with AI assistance. [Try the beta](https://climate-canopy-lab.thelivingpixel.chatgpt.site/)
+- **[Climate Canopy](https://github.com/LivingPixel-pixel/climate-canopy)** · I designed and developed an open-source climate journal that stores data in the browser, with AI assistance. [Try the beta](https://climate-canopy-lab.thelivingpixel.chatgpt.site/)
 
   <p><img src="assets/climate-canopy-home-profile.jpg" width="280" alt="Climate Canopy starting screen for the footprint journal."> <img src="assets/climate-canopy-act-profile.jpg" width="280" alt="Climate Canopy garden and action planner for footprint experiments."></p>
 
