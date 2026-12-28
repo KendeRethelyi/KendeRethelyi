@@ -8,20 +8,26 @@ I study computer science at KIT in Karlsruhe. I build fleet planning software, d
 
 - **[Gapweaver](https://kendedanielrethelyi.de/projects/#gapweaver)** · I lead technical development on a flexible search and rescue robot. I designed the three-cord steering mechanism and the front camera mount in CAD.
 - **[SimuFleet](https://kendedanielrethelyi.de/projects/#simufleet)** · I build a dashboard to help operators decide which vehicles to switch to electric. It compares costs and payback by route and shows when each vehicle can charge within the depot’s power limit.
-- **[Visavi](https://kendedanielrethelyi.de/projects/#visavi)** · I work on software design and privacy for a platform where applicants can find employers, track their German work visa applications and share experiences.
+- <img src="assets/visavi-icon.png" width="20" height="20" align="absmiddle" alt=""> **[Visavi](https://kendedanielrethelyi.de/projects/#visavi)** · I work on software design and privacy for a platform where applicants can find employers, track their German work visa applications and share experiences.
 - **[PionierGarage IT](https://pioniergarage.de/)** · Five of my pull requests were merged into GROW, including [event pages](https://github.com/pioniergarage/growx/pull/160) and [signups](https://github.com/pioniergarage/growx/pull/157). [Registration](https://github.com/pioniergarage/growx/pull/161) saves answers only after sign-in and handles retries without duplicate entries. [Video embeds](https://github.com/pioniergarage/growx/pull/152) load after opt-in and disappear on withdrawal. I also built [contact and partnership forms in three languages](https://github.com/pioniergarage/pionier-garage-site/pull/52).
+
+## Teaching
+
+**[Informatik-Wintercamp 2027](https://bwinf.de/mehr-informatik/chancen/workshops/) · BWINF workshop mentor · March 2027**
+
+I’m preparing a two-day workshop for **15 secondary school students**. They’ll use AI coding agents to build bots for [Frostbyte](https://frostbyte-wintercamp-arena.thelivingpixel.chatgpt.site/), the arena I built for the workshop. When a bot takes a detour or overbids at auction, students can replay the match, inspect the code and write a test to catch the mistake.
 
 ## Recent releases
 
 | Project | What you can try |
 | --- | --- |
-| [Frostbyte](https://frostbyte-wintercamp-arena.thelivingpixel.chatgpt.site/) | Pit bots against each other in three games and replay matches to see where a strategy went wrong. I built the arena for a two-day BWINF Wintercamp workshop I’m preparing for 15 students. |
+| [Frostbyte](https://frostbyte-wintercamp-arena.thelivingpixel.chatgpt.site/) | Pit bots against each other in three games and replay matches to see where a strategy went wrong. |
 | [Still](https://kende-daniel-rethelyi.itch.io/still) | Start an offline Android focus session with one of five soundscapes. With optional read-only calendar access, the timer can leave five minutes before the next appointment. |
 | [BLOCKSPIRE](https://kende-daniel-rethelyi.itch.io/blockspire) | Clear a board with three pieces in 48 puzzles in version 1.2. The [open-source TypeScript engine](https://github.com/LivingPixel-pixel/blockspire) has 73 tests, including 290 simulated games with no stalls detected. |
 | [Misaligned](https://kende-daniel-rethelyi.itch.io/misaligned) | Navigate shifting corridors by sound. I led the team that won **first place at HACK//OPS Game Jam Karlsruhe 2026**. Chapter I includes sound captions and reduced motion. |
 
 <details>
-<summary>See the CAD models, early dashboard and gameplay</summary>
+<summary>See the CAD models, early dashboard, Visavi logo and gameplay</summary>
 
 **Gapweaver**
 
@@ -30,6 +36,10 @@ I study computer science at KIT in Karlsruhe. I build fleet planning software, d
 **SimuFleet**
 
 <p><img src="assets/logitrans-dashboard-profile.jpg" width="280" alt="Earlier SimuFleet prototype comparing fleet replacement costs."> <img src="assets/logitrans-charging-plan-profile.jpg" width="280" alt="Simulated charging schedule showing prices and charging windows for each truck."></p>
+
+**Visavi**
+
+<a href="https://kendedanielrethelyi.de/projects/#visavi"><img src="assets/visavi-logo.png" width="280" alt="Visavi"></a>
 
 **Misaligned**
 
