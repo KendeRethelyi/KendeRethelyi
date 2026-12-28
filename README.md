@@ -46,10 +46,10 @@ I also worked on [event details](https://github.com/pioniergarage/growx/pull/160
 
 ## Computer vision
 
-[TrackGuard](https://github.com/LivingPixel-pixel/trackguard-localization) · At the SchubKI National AI Hackathon, I led a team of five building a seven-camera tracker for a race car. On a two-lap recording with a known starting pose, it tracked 411 of 460 frames with a root mean square position error of 17.5 cm. [See the replay](https://livingpixel-pixel.github.io/trackguard-localization/)
+[TrackGuard](https://github.com/KendeRethelyi/trackguard-localization) · At the SchubKI National AI Hackathon, I led a team of five building a seven-camera tracker for a race car. On a two-lap recording with a known starting pose, it tracked 411 of 460 frames with a root mean square position error of 17.5 cm. [See the replay](https://kenderethelyi.github.io/trackguard-localization/)
 
 <p align="center">
-  <a href="https://livingpixel-pixel.github.io/trackguard-localization/"><img src="assets/trackguard-replay.png" width="100%" alt="TrackGuard development replay with the estimated car position on the racetrack and graphs of position and yaw error."></a>
+  <a href="https://kenderethelyi.github.io/trackguard-localization/"><img src="assets/trackguard-replay.png" width="100%" alt="TrackGuard development replay with the estimated car position on the racetrack and graphs of position and yaw error."></a>
 </p>
 
 <details>
@@ -88,7 +88,7 @@ I’m preparing a two-day workshop for 15 secondary school students. They’ll u
 | --- | --- |
 | [Frostbyte](https://frostbyte-wintercamp-arena.thelivingpixel.chatgpt.site/) | Pit bots against each other in three games and replay matches to see where a strategy went wrong. |
 | [Still](https://kende-daniel-rethelyi.itch.io/still) | Run an offline Android focus timer that fits sessions between appointments. |
-| [BLOCKSPIRE](https://kende-daniel-rethelyi.itch.io/blockspire) | Clear the board with just three pieces. Try 48 puzzles or explore the [TypeScript engine](https://github.com/LivingPixel-pixel/blockspire). |
+| [BLOCKSPIRE](https://kende-daniel-rethelyi.itch.io/blockspire) | Clear the board with just three pieces. Try 48 puzzles or explore the [TypeScript engine](https://github.com/KendeRethelyi/blockspire). |
 | [Misaligned](https://kende-daniel-rethelyi.itch.io/misaligned) | Navigate shifting corridors by sound. I lead the team that won first place at the 2026 HACK//OPS Game Jam Karlsruhe. Chapter I includes sound captions and reduced motion. |
 
 <p align="center">
@@ -100,19 +100,19 @@ I’m preparing a two-day workshop for 15 secondary school students. They’ll u
 
 <p align="center">
   <a href="https://github.com/Jokel8/silenceai"><img src="assets/silenceai-prototype-profile.jpg" width="32%" alt="SilenceAI’s sign recognition prototype."></a>
-  <a href="https://github.com/LivingPixel-pixel/CraftGPT"><img src="assets/craftgpt-wolf-profile.jpg" width="32%" alt="Wolf structure previewed in Minecraft with CraftGPT."></a>
-  <a href="https://github.com/LivingPixel-pixel/climate-canopy"><img src="assets/climate-canopy-act-profile.jpg" width="32%" alt="Climate Canopy garden and action planner."></a>
+  <a href="https://github.com/KendeRethelyi/CraftGPT"><img src="assets/craftgpt-wolf-profile.jpg" width="32%" alt="Wolf structure previewed in Minecraft with CraftGPT."></a>
+  <a href="https://github.com/KendeRethelyi/climate-canopy"><img src="assets/climate-canopy-act-profile.jpg" width="32%" alt="Climate Canopy garden and action planner."></a>
 </p>
 
 - [SilenceAI](https://github.com/Jokel8/silenceai) · Python · I co-founded the German Sign Language recognition project, coordinated the team and presented our prototype. We reached the GROW 2025/26 final at KIT.
 
-- [CraftGPT](https://github.com/LivingPixel-pixel/CraftGPT) · Java, Fabric · I designed a workflow for previewing and revising AI-generated Minecraft builds before placing them. The experimental release includes [builds for seven game versions](https://github.com/LivingPixel-pixel/CraftGPT/blob/main/docs/V1_VALIDATION.md).
+- [CraftGPT](https://github.com/KendeRethelyi/CraftGPT) · Java, Fabric · I designed a workflow for previewing and revising AI-generated Minecraft builds before placing them. The experimental release includes [builds for seven game versions](https://github.com/KendeRethelyi/CraftGPT/blob/main/docs/V1_VALIDATION.md).
 
-- [Climate Canopy](https://github.com/LivingPixel-pixel/climate-canopy) · I designed and developed an open-source climate journal that stores data in the browser, with AI assistance. [Try the beta](https://climate-canopy-lab.thelivingpixel.chatgpt.site/)
+- [Climate Canopy](https://github.com/KendeRethelyi/climate-canopy) · I designed and developed an open-source climate journal that stores data in the browser, with AI assistance. [Try the beta](https://climate-canopy-lab.thelivingpixel.chatgpt.site/)
 
 - [WattSeal](https://github.com/Daminoup88/WattSeal) · Rust · I contributed five merged pull requests to a desktop energy monitor, including [German localization](https://github.com/Daminoup88/WattSeal/pull/137), [configurable process count](https://github.com/Daminoup88/WattSeal/pull/135), [close preferences](https://github.com/Daminoup88/WattSeal/pull/146), [hardware tooltips](https://github.com/Daminoup88/WattSeal/pull/134) and [responsive chart headers](https://github.com/Daminoup88/WattSeal/pull/145).
 
-- [Newman polynomials](https://github.com/LivingPixel-pixel/newman-polynomial-degree-obstructions) · I initiated and supervised an AI research workflow that produced a manuscript, proofs and exact computational certificates for a restricted problem.
+- [Newman polynomials](https://github.com/KendeRethelyi/newman-polynomial-degree-obstructions) · I initiated and supervised an AI research workflow that produced a manuscript, proofs and exact computational certificates for a restricted problem.
 
 <details>
 <summary>View prototypes, open-source contributions and research images</summary>
